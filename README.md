@@ -4,8 +4,6 @@ A 2D mobile-robot simulator where a robot **explores an unknown map using lidar*
 
 No hardware, no ROS, no GPU. Just Python, NumPy and Matplotlib.
 
-![Navigation demo](assets/navigation.gif)
-
 ## What's inside
 
 | Module | What it does |
@@ -32,7 +30,7 @@ On the default seed, A\* finds the optimal 54.4-cell path instantly, while Q-lea
 ## Quick start
 
 ```bash
-git clone https://github.com/<your-username>/robonav.git
+git clone https://github.com/faizanahmed124/robonav.git
 cd robonav
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
@@ -51,15 +49,4 @@ Try different maps with `--seed`, and longer training with `--episodes`.
 | Online lidar + A\* replanning | 61.3 | Map unknown at start, 147 replans |
 | Q-learning (greedy policy) | 62.0 | ~2,000 training episodes |
 
-## Roadmap
 
-- [ ] Inflate obstacles by robot radius for safer clearance
-- [ ] D\* Lite for incremental replanning
-- [ ] Deep Q-network / PPO agent using raw lidar as input
-- [ ] Dynamic (moving) obstacles
-- [ ] Port the controller to a real robot (Raspberry Pi + ultrasonic/lidar)
-
-## License
-
-MIT
-# Robonav
